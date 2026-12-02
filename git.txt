@@ -70,3 +70,5 @@
 8.git tag
 9.git push
 	git push origin main
+	
+https://zsc.github.io/new_games_201/html/index.html
